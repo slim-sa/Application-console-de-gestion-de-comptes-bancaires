@@ -1,27 +1,33 @@
-# Application-console-de-gestion-de-comptes-bancaires
-Application console de gestion bancaire en C (Code::Blocks) : comptes, dépôts, retraits, transferts, historique et statistiques, avec sauvegarde dans des fichiers texte.
-Fonctionnalités
-Ajouter un compte bancaire
-Afficher tous les comptes
-Effectuer un dépôt, un retrait ou un transfert
-Rechercher un compte et consulter son solde
-Afficher l’historique des transactions
-Afficher des statistiques : nombre de comptes et les 3 plus grands soldes
-Utilisation
+# Gestion bancaire en C
 
-Choisissez une option dans le menu en tapant son numéro, puis suivez les instructions. L’option 0 quitte le programme.
+Application console de gestion de comptes bancaires, développée en C avec Code::Blocks. Les données sont enregistrées dans des fichiers texte, ce qui permet de les retrouver à chaque exécution.
 
-À la saisie :
+## Fonctionnalités
 
-le nom, le prénom, le téléphone et la date ne doivent pas contenir d’espaces ;
-les montants s’écrivent avec un point pour les décimales (ex. 150.50).
-Données
-Fichier	Contenu
-client.txt	Clients, comptes et soldes
-transaction.txt	Historique des dépôts, retraits et transferts
+- Ajouter un compte bancaire
+- Afficher tous les comptes
+- Rechercher un compte
+- Consulter un solde
+- Effectuer un dépôt, un retrait ou un transfert
+- Afficher l’historique des transactions
+- Afficher le nombre de comptes et les 3 plus grands soldes
 
-Ces fichiers sont créés automatiquement dans le dossier d’exécution. Chaque client possède un seul compte, dont l’identifiant est le même que celui du client.
+## Utilisation
 
-Notions utilisées
+1. Lancez le programme.
+2. Tapez le numéro d’une option du menu.
+3. Suivez les instructions à l’écran.
+4. Tapez `0` pour quitter.
+
+Le nom, le prénom, le téléphone et la date se saisissent sans espaces. Les décimales s’écrivent avec un point (ex. `150.50`).
+
+## Fichiers de données
+
+- `client.txt` : les clients, leurs comptes et leurs soldes
+- `transaction.txt` : l’historique des dépôts, retraits et transferts
+
+Ces fichiers sont créés automatiquement.
+
+## Notions utilisées
 
 Structures, fichiers, pointeurs, allocation dynamique, récursivité et tri.
