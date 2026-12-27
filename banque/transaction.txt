@@ -1,0 +1,3 @@
+ID transaction : 1, Type : depot, ID compte source : 1, ID compte destination : 1, Montant : 200.00, Date : 2026
+ID transaction : 2, Type : retrait, ID compte source : 1, ID compte destination : 1, Montant : 50.00, Date : 2026
+ID transaction : 3, Type : transfert, ID compte source : 1, ID compte destination : 2, Montant : 300.00, Date : 2026
